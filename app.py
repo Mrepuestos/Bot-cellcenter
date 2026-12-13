@@ -138,7 +138,7 @@ AVISO_IA = ("👋 ¡Hola! Te atiende el asistente virtual de *Cell Center 4620*,
 
 # ── Ubicación de la tienda ────────────────────────────────────────────────────
 TIENDA_LAT = 10.232444
-TIENDA_LNG = -66.664611
+TIENDA_LNG = -66.664972
 TIENDA_NOMBRE = "Cell Center 4620"
 TIENDA_DIRECCION = ("Centro, Av San Rafael entre calle El Carmen y Sucre, "
                     "frente al CC La Asunción, a 30 mtrs de la parada de Mopia")
