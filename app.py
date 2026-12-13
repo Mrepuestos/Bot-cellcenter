@@ -137,12 +137,12 @@ AVISO_IA = ("👋 ¡Hola! Te atiende el asistente virtual de *Cell Center 4620*,
             "al momento, pero puedo cometer errores.")
 
 # ── Ubicación de la tienda ────────────────────────────────────────────────────
-TIENDA_LAT = 10.2325
-TIENDA_LNG = -66.664972
+TIENDA_LAT = 10.232444
+TIENDA_LNG = -66.664611
 TIENDA_NOMBRE = "Cell Center 4620"
 TIENDA_DIRECCION = ("Centro, Av San Rafael entre calle El Carmen y Sucre, "
                     "frente al CC La Asunción, a 30 mtrs de la parada de Mopia")
-FOTO_FACHADA_URL = "https://i.postimg.cc/rwZJRKzD/Whats-App-Image-2026-10-07-at-9-08-11-AM.jpg"
+FOTO_FACHADA_URL = "https://raw.githubusercontent.com/Mrepuestos/Bot-cellcenter/main/media/WhatsApp%20Image%202026-12-13%20at%209.17.11%20AM.jpeg"
 VIDEO_HONOR_PLAY_20A_URL = "https://raw.githubusercontent.com/Mrepuestos/Bot-cellcenter/main/media/honor_play_20a.mp4"
 VIDEO_TECNO_SPARK_GO_3_URL = "https://raw.githubusercontent.com/Mrepuestos/Bot-cellcenter/main/media/tecno_spark_go_3.mp4"
 VIDEO_TECNO_29800_URL = VIDEO_TECNO_SPARK_GO_3_URL   # mismo video nuevo del Tecno para los dos anuncios
